@@ -1,0 +1,631 @@
+[2025-09-20 02:39:17,684] INFO in app.main: Application startup initiated
+[2025-09-20 02:39:17,697] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 02:39:17,698] INFO in app.main: Admin initialized successfully
+[2025-09-20 02:39:17,698] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 02:39:17,698] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 02:39:44,415] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:39:44,436] ERROR in app.db: Ошибка работы сессии БД: expected token 'end of statement block', got 'footer'
+[2025-09-20 02:39:44,506] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/favicon.ico
+[2025-09-20 02:39:44,507] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:43:33,867] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:43:33,889] ERROR in app.db: Ошибка работы сессии БД: expected token 'end of statement block', got 'footer'
+[2025-09-20 02:44:53,157] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/notes
+[2025-09-20 02:44:53,162] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-20 02:44:53,164] INFO in app.core.middleware: Response status: 401
+[2025-09-20 02:44:59,740] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:44:59,770] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:44:59,788] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:44:59,790] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:44:59,791] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:44:59,798] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:44:59,799] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:44:59,802] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:45:07,977] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-20 02:45:08,018] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:45:08,052] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:45:08,055] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:45:08,060] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:45:08,061] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:45:14,309] INFO in app.core.middleware: Incoming request: POST http://localhost:8002/login
+[2025-09-20 02:45:14,372] INFO in app.core.middleware: Incoming request: POST http://localhost:8002/auth/login
+[2025-09-20 02:45:14,520] INFO in app.core.middleware: Response status: 204
+[2025-09-20 02:45:14,521] INFO in httpx: HTTP Request: POST http://localhost:8002/auth/login "HTTP/1.1 204 No Content"
+[2025-09-20 02:45:14,524] INFO in app.core.middleware: Response status: 303
+[2025-09-20 02:45:14,529] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:45:14,543] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:45:14,572] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:45:14,575] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:45:14,576] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:45:14,583] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:45:14,584] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:45:14,586] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:15,252] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:49:15,266] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:49:15,287] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:49:15,288] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:49:15,289] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:49:15,293] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:15,294] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:15,295] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:41,425] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:49:41,437] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:49:41,453] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:49:41,454] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:49:41,456] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:49:41,463] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:41,464] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:41,466] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:42,507] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:49:42,514] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:49:42,526] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:49:42,527] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:49:42,527] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:49:42,531] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:42,532] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:42,532] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:43,156] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:49:43,166] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:49:43,181] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:49:43,181] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:49:43,182] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:49:43,187] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:43,187] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:43,188] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:43,956] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:49:43,963] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:49:43,981] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:49:43,981] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:49:43,982] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:49:43,987] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:43,987] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:43,988] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:46,213] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:49:46,221] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:49:46,237] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:49:46,238] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:49:46,239] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:49:46,244] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:46,244] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:46,245] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:47,145] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:49:47,152] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:49:47,169] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:49:47,170] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:49:47,170] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:49:47,174] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:47,176] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:47,176] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:47,829] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:49:47,838] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:49:47,854] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:49:47,854] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:49:47,855] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:49:47,860] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:47,861] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:49:47,862] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:19,935] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:19,947] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:19,969] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:19,970] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:19,971] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:19,976] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:19,977] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:19,978] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:20,896] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:20,910] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:20,935] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:20,936] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:20,937] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:20,944] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:20,945] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:20,947] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:21,829] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:21,841] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:21,868] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:21,868] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:21,869] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:21,874] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:21,876] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:21,876] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:22,871] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:22,886] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:22,908] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:22,909] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:22,910] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:22,915] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:22,916] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:22,918] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:23,625] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:23,638] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:23,659] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:23,660] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:23,661] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:23,665] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:23,667] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:23,668] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,287] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:24,299] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:24,324] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:24,325] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:24,326] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:24,330] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,331] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,333] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,713] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:24,729] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:24,747] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:24,748] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:24,750] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:24,758] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,760] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,761] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,926] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:24,944] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:24,960] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:24,961] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:24,962] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:24,968] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,970] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:24,974] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,142] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:25,154] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:25,177] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:25,178] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:25,179] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:25,184] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,186] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,186] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,342] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:25,358] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:25,376] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:25,377] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:25,378] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:25,387] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,388] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,390] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,555] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:25,571] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:25,594] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:25,595] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:25,596] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:25,604] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,605] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,606] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,781] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:25,797] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:25,824] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:25,825] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:25,826] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:25,832] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,833] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,834] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:25,978] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:25,995] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:26,013] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:26,014] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:26,014] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:26,022] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,023] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,025] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,189] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:26,203] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:26,226] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:26,227] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:26,228] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:26,235] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,237] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,238] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,376] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:26,391] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:26,408] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:26,409] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:26,409] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:26,417] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,418] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,419] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,579] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:26,594] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:26,612] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:26,612] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:26,613] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:26,620] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,621] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:26,623] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:41,460] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:41,471] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:41,491] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:41,493] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:41,494] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:41,498] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:41,500] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:41,501] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:42,108] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:42,121] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:42,143] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:42,144] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:42,145] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:42,150] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:42,152] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:42,153] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:42,988] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:43,003] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:43,024] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:43,025] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:43,026] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:43,031] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:43,032] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:43,033] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:43,673] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:43,689] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:43,707] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:43,707] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:43,708] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:43,714] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:43,716] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:43,717] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,180] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:44,191] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:44,207] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:44,208] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:44,208] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:44,215] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,216] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,216] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,609] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:44,626] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:44,644] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:44,644] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:44,645] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:44,651] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,652] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,653] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,891] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:44,906] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:44,924] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:44,925] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:44,926] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:44,932] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,932] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:44,935] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,142] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:45,158] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:45,176] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:45,176] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:45,177] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:45,184] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,185] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,187] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,408] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:45,424] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:45,441] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:45,442] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:45,443] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:45,449] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,451] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,451] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,649] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:45,663] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:45,681] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:45,685] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:45,686] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:45,693] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,694] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,695] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,873] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:45,889] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:45,908] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:45,909] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:45,910] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:45,917] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,919] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:45,920] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,127] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:46,142] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:46,160] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:46,161] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:46,162] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:46,172] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,172] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,174] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,379] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:46,395] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:46,415] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:46,416] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:46,417] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:46,425] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,426] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,428] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,661] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:46,678] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:46,697] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:46,698] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:46,699] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:46,709] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,711] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,712] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,926] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:46,942] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:46,958] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:46,959] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:46,959] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:46,966] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,967] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:46,968] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,144] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:47,157] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:47,174] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:47,174] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:47,175] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:47,182] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,183] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,185] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,431] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:47,452] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:47,481] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:47,482] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:47,483] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:47,490] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,492] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,493] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,659] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:47,676] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:47,694] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:47,695] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:47,696] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:47,706] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,707] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,709] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,877] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:47,892] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:47,910] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:47,911] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:47,912] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:47,920] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,921] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:47,923] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:48,093] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:48,110] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:48,128] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:48,129] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:48,130] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:48,139] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:48,140] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:48,142] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:51,991] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/notes
+[2025-09-20 02:50:52,039] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:52,067] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:52,068] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:52,073] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:52,075] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:58,760] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:50:58,770] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:50:58,789] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:50:58,791] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:50:58,792] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:50:58,796] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:58,798] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:50:58,798] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:55:59,499] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:55:59,527] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:55:59,543] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:55:59,544] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:55:59,545] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:55:59,547] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:55:59,549] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:55:59,555] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:55:59,555] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:55:59,556] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:13,598] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/notes
+[2025-09-20 02:56:13,618] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:56:13,641] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:56:13,643] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:56:13,646] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:13,648] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:16,510] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:56:16,519] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:56:16,539] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:56:16,540] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:56:16,542] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:56:16,547] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:16,547] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:16,549] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:44,656] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:56:44,665] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:56:44,690] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:56:44,691] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:56:44,692] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:56:44,693] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:56:44,697] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:44,698] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:44,699] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:44,701] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:56:51,147] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:56:51,159] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:56:51,177] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:56:51,178] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:56:51,179] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:56:51,180] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:56:51,183] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:51,184] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:51,185] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:56:51,187] INFO in app.core.middleware: Response status: 304
+[2025-09-20 02:57:04,831] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:57:04,841] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:57:04,861] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:57:04,862] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:57:04,862] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:57:04,863] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:57:04,866] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:57:04,867] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:57:04,868] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:57:04,870] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:58:39,093] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:58:39,103] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:58:39,117] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:58:39,118] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:58:39,118] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:58:39,119] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:58:39,122] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:39,123] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:39,124] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:39,126] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:58:41,172] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/notes
+[2025-09-20 02:58:41,182] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:58:41,205] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:58:41,206] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:58:41,206] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:58:41,209] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:41,210] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:41,213] INFO in app.core.middleware: Response status: 304
+[2025-09-20 02:58:45,354] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:58:45,361] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:58:45,379] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:58:45,379] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:58:45,381] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:58:45,382] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:58:45,386] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:45,387] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:45,388] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:45,390] INFO in app.core.middleware: Response status: 304
+[2025-09-20 02:58:54,426] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/notes
+[2025-09-20 02:58:54,436] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:58:54,453] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:58:54,455] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:58:54,456] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:58:54,460] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:54,461] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:54,463] INFO in app.core.middleware: Response status: 304
+[2025-09-20 02:58:56,322] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:58:56,339] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:58:56,353] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:58:56,354] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:58:56,354] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:58:56,355] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:58:56,359] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:56,361] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:56,361] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:56,363] INFO in app.core.middleware: Response status: 304
+[2025-09-20 02:58:59,791] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/notes
+[2025-09-20 02:58:59,803] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:58:59,821] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:58:59,822] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:58:59,822] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:58:59,827] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:59,829] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:58:59,831] INFO in app.core.middleware: Response status: 304
+[2025-09-20 02:59:01,059] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-20 02:59:01,076] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:59:01,094] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:59:01,094] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:59:01,095] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:59:01,095] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-20 02:59:01,099] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:59:01,099] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:59:01,099] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:59:01,100] INFO in app.core.middleware: Response status: 304
+[2025-09-20 02:59:29,213] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/notes
+[2025-09-20 02:59:29,230] INFO in app.core.middleware: Response status: 200
+[2025-09-20 02:59:29,264] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-20 02:59:29,266] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-09-20 02:59:29,268] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-20 02:59:29,273] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:59:29,274] INFO in app.core.middleware: Response status: 404
+[2025-09-20 02:59:29,278] INFO in app.core.middleware: Response status: 304
+[2025-09-20 06:59:18,286] INFO in app.main: Application startup initiated
+[2025-09-20 06:59:18,297] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 06:59:18,298] INFO in app.main: Admin initialized successfully
+[2025-09-20 06:59:18,298] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 06:59:18,299] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 07:01:12,415] INFO in app.main: Application startup initiated
+[2025-09-20 07:01:12,431] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:01:12,432] INFO in app.main: Admin initialized successfully
+[2025-09-20 07:01:12,432] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 07:01:12,433] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 07:04:46,723] INFO in app.main: Application shutdown
+[2025-09-20 07:19:52,405] INFO in app.main: Application startup initiated
+[2025-09-20 07:19:52,416] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:19:52,416] INFO in app.main: Admin initialized successfully
+[2025-09-20 07:32:17,441] INFO in app.main: Application startup initiated
+[2025-09-20 07:32:17,460] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:32:17,461] INFO in app.main: Admin initialized successfully
+[2025-09-20 07:35:34,787] INFO in app.main: Application startup initiated
+[2025-09-20 07:35:34,807] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:35:34,808] INFO in app.main: Admin initialized successfully
+[2025-09-20 07:36:19,621] INFO in app.main: Application startup initiated
+[2025-09-20 07:36:19,636] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:36:19,637] INFO in app.main: Admin initialized successfully
+[2025-09-20 07:40:13,545] INFO in app.main: Application startup initiated
+[2025-09-20 07:40:13,557] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:40:13,557] INFO in app.main: Admin initialized successfully
+[2025-09-20 07:44:58,493] INFO in app.main: Application startup initiated
+[2025-09-20 07:44:58,506] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:44:58,506] INFO in app.main: Admin initialized successfully
+[2025-09-20 07:45:59,954] INFO in app.main: Application startup initiated
+[2025-09-20 07:45:59,977] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:45:59,977] INFO in app.main: Admin initialized successfully
+[2025-09-20 07:47:46,858] INFO in app.main: Application startup initiated
+[2025-09-20 07:47:46,869] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 07:47:46,870] INFO in app.main: Admin initialized successfully
+[2025-09-20 09:15:24,296] INFO in app.main: Application startup initiated
+[2025-09-20 09:15:24,306] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 09:15:24,306] INFO in app.main: Admin initialized successfully
+[2025-09-20 09:15:24,313] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:15:24,313] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:16:38,171] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 09:18:33,794] INFO in app.main: Application shutdown
+[2025-09-20 09:18:37,529] INFO in app.main: Application startup initiated
+[2025-09-20 09:18:37,540] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 09:18:37,540] INFO in app.main: Admin initialized successfully
+[2025-09-20 09:18:37,546] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:18:37,547] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:18:40,815] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 09:18:40,828] INFO in app.core.middleware: Response status: 200
+[2025-09-20 09:30:31,657] INFO in app.main: Application shutdown
+[2025-09-20 09:30:35,478] INFO in app.main: Application startup initiated
+[2025-09-20 09:30:35,487] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 09:30:35,487] INFO in app.main: Admin initialized successfully
+[2025-09-20 09:30:35,491] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:30:35,492] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:56:56,036] INFO in app.main: Application shutdown
+[2025-09-20 09:56:59,660] INFO in app.main: Application startup initiated
+[2025-09-20 09:56:59,671] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 09:56:59,671] INFO in app.main: Admin initialized successfully
+[2025-09-20 09:56:59,675] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:56:59,676] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:57:38,864] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 09:57:38,877] INFO in app.core.middleware: Response status: 200
+[2025-09-20 09:57:55,672] INFO in app.main: Application shutdown
+[2025-09-20 09:57:59,390] INFO in app.main: Application startup initiated
+[2025-09-20 09:57:59,402] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 09:57:59,403] INFO in app.main: Admin initialized successfully
+[2025-09-20 09:57:59,411] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:57:59,412] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:58:02,932] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 09:58:02,943] INFO in app.core.middleware: Response status: 200
+[2025-09-20 09:59:10,521] INFO in app.main: Application startup initiated
+[2025-09-20 09:59:10,531] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 09:59:10,532] INFO in app.main: Admin initialized successfully
+[2025-09-20 09:59:10,536] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:59:10,537] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 09:59:12,192] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 09:59:12,204] INFO in app.core.middleware: Response status: 200
+[2025-09-20 10:01:12,742] INFO in app.main: Application shutdown
+[2025-09-20 10:01:16,450] INFO in app.main: Application startup initiated
+[2025-09-20 10:01:16,460] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 10:01:16,460] INFO in app.main: Admin initialized successfully
+[2025-09-20 10:01:16,465] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 10:01:16,466] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 10:01:37,138] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 10:01:37,154] INFO in app.core.middleware: Response status: 200
+[2025-09-20 10:53:03,696] INFO in app.main: Application shutdown
+[2025-09-20 10:53:07,491] INFO in app.main: Application startup initiated
+[2025-09-20 10:53:07,502] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-20 10:53:07,503] INFO in app.main: Admin initialized successfully
+[2025-09-20 10:53:07,508] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 10:53:07,509] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-20 10:53:12,863] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 10:53:12,871] INFO in app.core.middleware: Response status: 200
+[2025-09-20 10:53:24,242] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 10:53:24,248] INFO in app.core.middleware: Response status: 200
+[2025-09-20 12:36:21,442] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/chat
+[2025-09-20 12:36:21,449] INFO in app.core.middleware: Response status: 200

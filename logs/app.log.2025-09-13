@@ -1,0 +1,157 @@
+[2025-09-13 11:03:42,799] INFO in app.main: Application startup initiated
+[2025-09-13 11:03:42,808] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 11:03:42,809] INFO in app.main: Admin initialized successfully
+[2025-09-13 11:03:42,809] INFO in app.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 11:03:42,809] INFO in app.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 11:04:36,602] INFO in app.core.middleware: Incoming request: POST http://localhost:8002/categories/
+[2025-09-13 11:04:36,693] INFO in app.crud.base: Создан новый объект id=10 в Category
+[2025-09-13 11:04:36,695] INFO in app.core.middleware: Response status: 200
+[2025-09-13 11:49:08,607] INFO in app.main: Application startup initiated
+[2025-09-13 11:49:08,616] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 11:49:08,616] INFO in app.main: Admin initialized successfully
+[2025-09-13 11:49:08,616] INFO in app.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 11:49:08,617] INFO in app.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:08:27,588] INFO in app.main: Application shutdown
+[2025-09-13 13:32:41,236] INFO in app.main: Application startup initiated
+[2025-09-13 13:32:41,246] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 13:32:41,246] INFO in app.main: Admin initialized successfully
+[2025-09-13 13:32:41,247] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:32:41,247] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:32:42,764] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-13 13:32:42,770] INFO in app.core.middleware: Response status: 200
+[2025-09-13 13:35:00,344] INFO in app.main: Application shutdown
+[2025-09-13 13:35:03,426] INFO in app.main: Application startup initiated
+[2025-09-13 13:35:03,435] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 13:35:03,435] INFO in app.main: Admin initialized successfully
+[2025-09-13 13:35:03,435] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:35:03,436] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:38:31,613] INFO in app.main: Application shutdown
+[2025-09-13 13:38:34,686] INFO in app.main: Application startup initiated
+[2025-09-13 13:38:34,696] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 13:38:34,697] INFO in app.main: Admin initialized successfully
+[2025-09-13 13:38:34,697] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:38:34,698] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:38:54,567] INFO in app.main: Application shutdown
+[2025-09-13 13:38:57,218] INFO in app.main: Application startup initiated
+[2025-09-13 13:38:57,228] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 13:38:57,228] INFO in app.main: Admin initialized successfully
+[2025-09-13 13:38:57,228] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:38:57,229] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:38:59,726] INFO in app.main: Application startup initiated
+[2025-09-13 13:38:59,736] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 13:38:59,736] INFO in app.main: Admin initialized successfully
+[2025-09-13 13:38:59,736] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 13:38:59,737] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:14:19,823] INFO in app.main: Application shutdown
+[2025-09-13 14:14:23,833] INFO in app.main: Application startup initiated
+[2025-09-13 14:14:23,844] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:14:23,845] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:14:23,845] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:14:23,846] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:19:45,485] INFO in app.main: Application shutdown
+[2025-09-13 14:19:48,775] INFO in app.main: Application startup initiated
+[2025-09-13 14:19:48,785] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:19:48,786] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:19:48,787] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:19:48,787] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:27:18,313] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-13 14:27:18,330] INFO in app.core.middleware: Response status: 200
+[2025-09-13 14:27:18,362] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-13 14:27:18,370] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-13 14:27:18,372] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-13 14:27:18,376] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:27:18,379] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:27:18,380] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:28:33,755] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:28:33,756] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:29:01,099] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:29:01,100] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:29:02,123] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:29:02,124] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:29:10,680] INFO in app.main: Application shutdown
+[2025-09-13 14:29:14,334] INFO in app.main: Application startup initiated
+[2025-09-13 14:29:14,345] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:29:14,346] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:29:14,346] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:29:14,347] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:29:14,352] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:29:14,354] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:29:14,355] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:29:14,355] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:34:42,257] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:34:42,259] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:34:43,901] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:34:43,906] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:34:44,278] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:34:44,279] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:34:44,476] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:34:44,477] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:34:44,660] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:34:44,662] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:34:44,830] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:34:44,832] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:34:45,021] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:34:45,023] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:35:12,320] INFO in app.main: Application shutdown
+[2025-09-13 14:38:01,315] INFO in app.main: Application startup initiated
+[2025-09-13 14:38:01,326] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:38:01,327] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:38:01,327] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:38:01,327] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:38:04,618] INFO in app.main: Application startup initiated
+[2025-09-13 14:38:04,628] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:38:04,628] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:38:04,629] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:38:04,629] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:38:07,819] INFO in app.main: Application startup initiated
+[2025-09-13 14:38:07,830] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:38:07,830] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:38:07,831] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:38:07,831] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:38:10,829] INFO in app.main: Application startup initiated
+[2025-09-13 14:38:10,839] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:38:10,840] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:38:10,841] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:38:10,841] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:38:10,849] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:38:10,850] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:38:10,859] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/home
+[2025-09-13 14:38:10,864] INFO in app.core.middleware: Response status: 200
+[2025-09-13 14:38:10,864] INFO in app.core.middleware: Response status: 200
+[2025-09-13 14:38:10,865] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:38:40,391] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-09-13 14:38:40,401] INFO in app.core.middleware: Response status: 200
+[2025-09-13 14:38:40,423] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-09-13 14:38:40,424] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-09-13 14:38:40,425] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-09-13 14:38:40,431] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:38:40,432] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:38:40,433] INFO in app.core.middleware: Response status: 404
+[2025-09-13 14:38:44,262] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-09-13 14:38:44,264] INFO in app.core.middleware: Response status: 200
+[2025-09-13 14:38:59,787] INFO in app.core.middleware: Incoming request: POST http://localhost:8002/login
+[2025-09-13 14:38:59,875] ERROR in app.db: Ошибка работы сессии БД: 'UserManager' object has no attribute 'verify_password'
+[2025-09-13 14:41:20,042] INFO in app.main: Application shutdown
+[2025-09-13 14:41:23,628] INFO in app.main: Application startup initiated
+[2025-09-13 14:41:23,639] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:41:23,640] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:41:23,640] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:41:23,641] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:41:30,304] INFO in app.core.middleware: Incoming request: POST http://localhost:8002/login
+[2025-09-13 14:41:30,374] ERROR in app.db: Ошибка работы сессии БД: 'PasswordHelper' object has no attribute 'verify'
+[2025-09-13 14:57:19,419] INFO in app.main: Application shutdown
+[2025-09-13 14:57:22,302] INFO in app.main: Application startup initiated
+[2025-09-13 14:57:22,311] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:57:22,311] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:57:22,312] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:57:22,312] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:57:43,338] INFO in app.core.middleware: Incoming request: POST http://localhost:8002/login
+[2025-09-13 14:57:43,394] ERROR in app.db: Ошибка работы сессии БД: 'PasswordHelper' object has no attribute 'verify_password'
+[2025-09-13 14:58:29,246] INFO in app.main: Application shutdown
+[2025-09-13 14:58:32,178] INFO in app.main: Application startup initiated
+[2025-09-13 14:58:32,186] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-09-13 14:58:32,186] INFO in app.main: Admin initialized successfully
+[2025-09-13 14:58:32,187] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:58:32,187] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-09-13 14:58:38,659] INFO in app.core.middleware: Incoming request: POST http://localhost:8002/login
+[2025-09-13 14:58:38,720] ERROR in app.db: Ошибка работы сессии БД: 'UserManager' object has no attribute 'verify_password'

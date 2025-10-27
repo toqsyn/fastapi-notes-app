@@ -1,0 +1,27 @@
+[2025-09-13 14:38:59,875] ERROR in app.db: Ошибка работы сессии БД: 'UserManager' object has no attribute 'verify_password'
+[2025-09-13 14:41:30,374] ERROR in app.db: Ошибка работы сессии БД: 'PasswordHelper' object has no attribute 'verify'
+[2025-09-13 14:57:43,394] ERROR in app.db: Ошибка работы сессии БД: 'PasswordHelper' object has no attribute 'verify_password'
+[2025-09-13 14:58:38,720] ERROR in app.db: Ошибка работы сессии БД: 'UserManager' object has no attribute 'verify_password'
+[2025-09-14 11:17:29,907] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-14 11:17:53,546] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-14 11:20:00,058] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-14 11:20:19,322] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-14 11:33:13,189] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-14 11:33:31,708] ERROR in app.db: Ошибка работы сессии БД: 400: ErrorCode.LOGIN_BAD_CREDENTIALS
+[2025-09-14 11:33:39,408] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-14 12:05:51,001] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-14 12:08:48,241] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-14 14:07:18,352] ERROR in app.db: Ошибка работы сессии БД: 400: ErrorCode.REGISTER_USER_ALREADY_EXISTS
+[2025-09-17 12:46:45,794] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 12:46:49,929] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 13:12:44,038] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 13:13:27,420] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 13:16:39,184] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 13:20:02,628] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 13:26:15,015] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 13:31:50,890] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 13:31:53,573] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-17 13:33:17,697] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized
+[2025-09-20 02:39:44,436] ERROR in app.db: Ошибка работы сессии БД: expected token 'end of statement block', got 'footer'
+[2025-09-20 02:43:33,889] ERROR in app.db: Ошибка работы сессии БД: expected token 'end of statement block', got 'footer'
+[2025-09-20 02:44:53,162] ERROR in app.db: Ошибка работы сессии БД: 401: Unauthorized

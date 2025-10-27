@@ -1,0 +1,23 @@
+[2025-10-07 10:12:43,397] INFO in app.main: Application startup initiated
+[2025-10-07 10:12:43,415] INFO in app.admin.admin: Админ-панель успешно инициализирована
+[2025-10-07 10:12:43,416] INFO in app.main: Admin initialized successfully
+[2025-10-07 10:12:43,419] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-10-07 10:12:43,419] INFO in app.routes.router: Маршруты для пользователей и аутентификации подключены
+[2025-10-07 10:14:37,423] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/
+[2025-10-07 10:14:37,465] INFO in app.core.middleware: Response status: 200
+[2025-10-07 10:14:37,487] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-10-07 10:14:37,496] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/index.css
+[2025-10-07 10:14:37,498] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-10-07 10:14:37,499] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/hero.png
+[2025-10-07 10:14:37,502] INFO in app.core.middleware: Response status: 404
+[2025-10-07 10:14:37,506] INFO in app.core.middleware: Response status: 200
+[2025-10-07 10:14:37,507] INFO in app.core.middleware: Response status: 404
+[2025-10-07 10:14:37,507] INFO in app.core.middleware: Response status: 404
+[2025-10-07 10:14:38,280] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/favicon.ico
+[2025-10-07 10:14:38,282] INFO in app.core.middleware: Response status: 404
+[2025-10-07 10:14:41,554] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/login
+[2025-10-07 10:14:41,578] INFO in app.core.middleware: Response status: 200
+[2025-10-07 10:14:41,596] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/style.css
+[2025-10-07 10:14:41,599] INFO in app.core.middleware: Incoming request: GET http://localhost:8002/static/logo.png
+[2025-10-07 10:14:41,613] INFO in app.core.middleware: Response status: 404
+[2025-10-07 10:14:41,615] INFO in app.core.middleware: Response status: 404

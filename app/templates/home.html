@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Notes App{% endblock %}
+
+{% block content %}
+<section>
+    <h1>Welcome to Notes App</h1>
+
+    {% if user %}
+        <p>Hello, <strong>{{ user.full_name }}</strong> 👋</p>
+    {% else %}
+        <p>
+            Please <a href="/login">log in</a> to access your notes.
+        </p>
+    {% endif %}
+
+    <div>
+        {% if user %}
+            <a href="/notes" class="btn"><i class="fa fa-eye"></i> View Notes</a>
+            <a href="/profile" class="btn"><i class="fa fa-user-circle"></i> My Profile</a>
+        {% endif %}
+    </div>
+
+    <img src="/static/hero.png" alt="Hero">
+</section>
+{% endblock %}
+    

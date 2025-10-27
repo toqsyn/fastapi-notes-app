@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}My Notes - Notes App{% endblock %}
+
+{% block content %}
+<section style="max-width: 900px; margin: auto;">
+    <h1 style="font-size: 2rem; font-weight: 700; margin-bottom: 24px; text-align:center;">
+        My Notes
+    </h1>
+
+    {% if notes %}
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px;">
+            {% for note in notes %}
+            <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); display:flex; flex-direction:column;">
+                <h3 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 8px; color: var(--fg);">
+                    {{ note.title }}
+                </h3>
+                <p style="flex:1; font-size: 15px; line-height: 1.5; color:#4b5563; margin-bottom: 12px;">
+                    {{ note.content }}
+                </p>
+                <small style="color:#6b7280; margin-bottom: 16px;">Created at: {{ note.created_at }}</small>
+                
+                <div style="display: flex; gap: 10px;">
+                    <a href="/notes/edit/{{ note.id }}" class="btn" style="flex:1; text-align:center; background: var(--primary);">
+                        <i class="fa fa-pen"></i> Edit
+                    </a>
+                    <form action="/notes/delete/{{ note.id }}" method="post" style="flex:1;">
+                        <button type="submit" class="btn" style="width:100%; background: #ef4444;">
+                            <i class="fa fa-trash"></i> Delete
+                        </button>
+                    </form>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    {% else %}
+        <div style="text-align:center; padding: 40px; background:white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+            <p style="font-size: 18px; margin-bottom: 20px;">You have no notes yet.</p>
+            <a href="/notes/new" class="btn"><i class="fa fa-plus"></i> Create one!</a>
+        </div>
+    {% endif %}
+</section>
+
+<div style="text-align:center; margin-top: 40px;">
+    <a href="/" style="color: var(--fg); font-weight:500; text-decoration:none;">
+        <i class="fa fa-sign-out-alt"></i> Back
+    </a>
+</div>
+{% endblock %}
